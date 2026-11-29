@@ -1,0 +1,30 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# IDE state
+.idea/
+.vscode/
+*.iml
+
+# Java build output
+/out/
+/target/
+*.class
+
+# Generated runtime and test artifacts
+*.log
+*.tmp
+*.dat
+*.bin
+benchmark_data/
+btree_data/
+btree_data_test/
+engine_test_data*/
+concurrency_test_data/
+memory_leak_test_data/
+tamper_test_data/
+tcp_test_data/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
